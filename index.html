@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Guilherme Paim | Advocacia Ambiental e Imobiliária</title>
   <meta name="description" content="Segurança jurídica patrimonial, regularização fundiária, georreferenciamento, licenciamento ambiental e estruturação imobiliária de alto padrão." />
-  
+
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -144,7 +144,7 @@
     /* Estado Expandido: Card Vertical */
     #gp-video-card {
       width: 320px;
-      max-width: 90vw;
+      max-width: calc(100vw - 32px);
       border-radius: 22px;
       overflow: hidden;
       background-color: #FFFFFF;
@@ -194,8 +194,8 @@
     }
 
     .gp-ctrl-btn {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 9999px;
       background-color: rgba(15, 20, 18, 0.58);
       backdrop-filter: blur(6px);
@@ -256,6 +256,16 @@
       background-color: #153E2A;
       transform: translateY(-1px);
     }
+
+    @media (max-width: 640px) {
+      #gp-video-widget-root {
+        bottom: 16px;
+        right: 16px;
+      }
+      #gp-video-card {
+        width: 296px;
+      }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-champagne-500 selection:text-white">
@@ -289,17 +299,18 @@
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-ivory-300/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
       <a href="#" class="flex items-center gap-3 group">
-        <img 
-          src="assets/logo-horizontal.jpg" 
-          alt="Guilherme Paim - Direito Ambiental e Imobiliário" 
+        <img
+          src="assets/logo-horizontal.jpg"
+          alt="Guilherme Paim - Direito Ambiental e Imobiliário"
           class="h-12 sm:h-14 w-auto object-contain mix-blend-multiply"
         />
       </a>
 
-      <nav class="hidden md:flex items-center gap-9 text-sm font-medium text-neutral-600">
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-600">
         <a href="#atuacao" class="hover:text-forest-900 transition-colors">Áreas de Atuação</a>
         <a href="#modelos" class="hover:text-forest-900 transition-colors">Modelos de Assessoria</a>
         <a href="#portal" class="hover:text-forest-900 transition-colors">Portal do Cliente</a>
+        <a href="#blog" class="hover:text-forest-900 transition-colors">Blog</a>
         <a href="#escritorio" class="hover:text-forest-900 transition-colors">O Escritório</a>
       </nav>
 
@@ -308,12 +319,1326 @@
           <i data-lucide="lock" class="w-3.5 h-3.5 text-champagne-600"></i>
           Área do Cliente
         </a>
-        <button onclick="openModal('Atendimento Estratégico')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-forest-900 text-white hover:bg-forest-800 transition-all shadow-sm">
+        <button type="button" onclick="openModal('Atendimento Estratégico')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-forest-900 text-white hover:bg-forest-800 transition-all shadow-sm cursor-pointer">
           Agendar Consulta
         </button>
       </div>
     </div>
   </header>
 
-  <!-- HERO SECTION FULL-SIZE COM TEXTO À ESQUERDA -->
-  <section class="relative w-full min-h-[88vh] lg:min-h-[92vh] flex items-center overflow-
+  <main>
+    <!-- HERO SECTION FULL-SIZE COM TEXTO À ESQUERDA -->
+    <section class="relative w-full min-h-[88vh] lg:min-h-[92vh] flex items-center overflow-hidden bg-ivory-100 border-b border-ivory-300/70">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="assets/hero-guilherme.jpg"
+          alt="Dr. Guilherme Paim - Advocacia Ambiental e Imobiliária"
+          class="w-full h-full object-cover object-[78%_center] lg:object-right"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-ivory-100 via-ivory-100/95 lg:via-ivory-100/85 to-ivory-100/20 lg:to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ivory-100/80 via-transparent to-ivory-100/30 lg:hidden"></div>
+      </div>
+
+      <svg class="absolute -left-24 bottom-6 w-[440px] h-[440px] text-champagne-500/[0.06] pointer-events-none select-none z-0">
+        <use href="#gp-watermark"></use>
+      </svg>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 lg:py-24">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-sm border gold-hairline text-xs font-medium text-forest-900 mb-7 shadow-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne-500"></span>
+            Teresópolis &bull; Região Serrana &bull; Estado do Rio de Janeiro
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.65rem] font-bold tracking-tight text-forest-900 leading-[1.08] mb-6">
+            Segurança jurídica para o seu <span class="text-champagne-600">patrimônio</span> e empreendimento.
+          </h1>
+
+          <p class="text-base sm:text-lg text-neutral-700 leading-relaxed max-w-xl mb-9 font-normal">
+            Atuação técnica e preventiva em <strong>Direito Ambiental e Imobiliário</strong>. Blindagem documental, licenciamento estratégico e regularização fundiária com precisão executiva.
+          </p>
+
+          <!-- Barra de Triagem Rápida -->
+          <div class="bg-white/95 backdrop-blur-md p-2.5 rounded-2xl border border-ivory-300 editorial-shadow max-w-xl">
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <div class="sm:col-span-5 relative">
+                <label for="heroPerfil" class="block text-[10px] font-semibold uppercase tracking-wider text-neutral-400 px-3 pt-1">Perfil da Demanda</label>
+                <select id="heroPerfil" class="w-full bg-transparent text-sm font-medium text-forest-900 px-3 pb-1.5 focus:outline-none cursor-pointer">
+                  <option value="Incorporadora / Construtora">Incorporadora / Construtora</option>
+                  <option value="Proprietário Rural / Urbano">Proprietário Rural / Urbano</option>
+                  <option value="Investidor Imobiliário">Investidor Imobiliário</option>
+                  <option value="Defesa Ambiental / Auto">Defesa Ambiental / Auto</option>
+                </select>
+              </div>
+              <div class="sm:col-span-4 sm:border-l border-ivory-200 relative">
+                <label for="heroCidade" class="block text-[10px] font-semibold uppercase tracking-wider text-neutral-400 px-3 pt-1">Município / Região</label>
+                <input id="heroCidade" type="text" placeholder="Ex: Teresópolis, RJ" class="w-full bg-transparent text-sm font-medium text-forest-900 px-3 pb-1.5 placeholder:text-neutral-400 focus:outline-none" />
+              </div>
+              <div class="sm:col-span-3 flex items-center">
+                <button type="button" onclick="iniciarTriagemHero()" class="w-full h-full min-h-[46px] bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold rounded-xl px-4 transition-all flex items-center justify-center gap-1.5 cursor-pointer">
+                  Analisar
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-champagne-400"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selos de Especialidade -->
+          <div class="mt-9 pt-6 border-t border-forest-900/10 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs text-neutral-600 font-medium">
+            <div class="flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-champagne-600"></i>
+              <span>Due Diligence Imobiliária</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="trees" class="w-4 h-4 text-champagne-600"></i>
+              <span>Licenciamento &amp; CAR / INEA</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="compass" class="w-4 h-4 text-champagne-600"></i>
+              <span>Georreferenciamento SIRGAS 2000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: CARROSSEL DE ESPECIALIDADES -->
+    <section id="atuacao" class="py-20 lg:py-24 bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600 block mb-2">Especialidades Técnicas</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-900 tracking-tight">
+              Soluções jurídicas de ponta a ponta.
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-2.5">
+            <button type="button" onclick="scrollCarousel(-1)" aria-label="Anterior" class="w-11 h-11 rounded-full border border-ivory-300 bg-ivory-100 hover:bg-forest-900 hover:text-white hover:border-forest-900 text-forest-900 flex items-center justify-center transition-all cursor-pointer">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button type="button" onclick="scrollCarousel(1)" aria-label="Próximo" class="w-11 h-11 rounded-full border border-ivory-300 bg-ivory-100 hover:bg-forest-900 hover:text-white hover:border-forest-900 text-forest-900 flex items-center justify-center transition-all cursor-pointer">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <div id="servicesCarousel" class="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-4">
+          <div class="min-w-[290px] sm:min-w-[330px] bg-ivory-100 rounded-2xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all">
+            <div>
+              <div class="h-44 bg-ivory-200 relative overflow-hidden">
+                <img src="assets/georreferenciamento.jpg" alt="Regularização Fundiária e Georreferenciamento" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/50 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-4 px-2.5 py-1 rounded-md bg-white/95 text-[11px] font-semibold text-forest-900">SIRGAS 2000 &bull; INCRA</span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-bold text-forest-900 mb-2">Regularização Fundiária e Rural</h3>
+                <p class="text-sm text-neutral-600 leading-relaxed">
+                  Retificação de área, georreferenciamento, usucapião extrajudicial e certificação junto ao INCRA e Cartórios de Registro de Imóveis.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" onclick="openModal('Regularização Fundiária e Rural')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Solicitar análise técnica <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="min-w-[290px] sm:min-w-[330px] bg-ivory-100 rounded-2xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all">
+            <div>
+              <div class="h-44 bg-ivory-200 relative overflow-hidden">
+                <img src="assets/loteamento-planta.jpg" alt="Incorporação e Loteamentos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/50 via-transparent to-transparent"></div>
+                <span class="absolute bottom-3 left-4 px-2.5 py-1 rounded-md bg-white/95 text-[11px] font-semibold text-forest-900">Lei 4.591 &bull; Lei 6.766</span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-bold text-forest-900 mb-2">Incorporação e Loteamentos</h3>
+                <p class="text-sm text-neutral-600 leading-relaxed">
+                  Estruturação jurídica completa de empreendimentos imobiliários, memoriais de incorporação, convenções e contratos de compra e venda.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" onclick="openModal('Incorporação e Loteamentos')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Solicitar análise técnica <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="min-w-[290px] sm:min-w-[330px] bg-ivory-100 rounded-2xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all p-6">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-white border border-ivory-300 flex items-center justify-center text-champagne-600 mb-6">
+                <i data-lucide="trees" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-champagne-600 block mb-1.5">INEA &bull; IBAMA &bull; Municípios</span>
+              <h3 class="font-display text-lg font-bold text-forest-900 mb-3">Licenciamento Ambiental Estratégico</h3>
+              <p class="text-sm text-neutral-600 leading-relaxed">
+                Acompanhamento jurídico de LP, LI e LO, supressão vegetal, outorga de recursos hídricos, Reserva Legal, APP e Cadastro Ambiental Rural (CAR).
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-ivory-300/60">
+              <button type="button" onclick="openModal('Licenciamento Ambiental Estratégico')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Solicitar análise técnica <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="min-w-[290px] sm:min-w-[330px] bg-ivory-100 rounded-2xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all p-6">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-white border border-ivory-300 flex items-center justify-center text-champagne-600 mb-6">
+                <i data-lucide="file-search" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-champagne-600 block mb-1.5">Auditoria Patrimonial</span>
+              <h3 class="font-display text-lg font-bold text-forest-900 mb-3">Due Diligence Imobiliária</h3>
+              <p class="text-sm text-neutral-600 leading-relaxed">
+                Mapeamento profundo de passivos registrais, fiscais, ambientais e judiciais antes da aquisição de imóveis urbanos, áreas rurais ou glebas.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-ivory-300/60">
+              <button type="button" onclick="openModal('Due Diligence Imobiliária')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Solicitar análise técnica <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="min-w-[290px] sm:min-w-[330px] bg-ivory-100 rounded-2xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all p-6">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-white border border-ivory-300 flex items-center justify-center text-champagne-600 mb-6">
+                <i data-lucide="scale" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-champagne-600 block mb-1.5">Administrativo &amp; Judicial</span>
+              <h3 class="font-display text-lg font-bold text-forest-900 mb-3">Defesa em Autos de Infração</h3>
+              <p class="text-sm text-neutral-600 leading-relaxed">
+                Impugnação de multas ambientais, desembargo de obras e áreas, Termos de Ajustamento de Conduta (TAC) e defesa em ações civis públicas.
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-ivory-300/60">
+              <button type="button" onclick="openModal('Defesa em Autos de Infração')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Solicitar análise técnica <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: COMPARATIVO DE MODELOS DE ASSESSORIA -->
+    <section id="modelos" class="py-20 lg:py-24 bg-ivory-100 border-y border-ivory-300/70 relative overflow-hidden">
+      <svg class="absolute -right-24 top-10 w-[420px] h-[420px] text-champagne-500/[0.06] pointer-events-none select-none">
+        <use href="#gp-watermark"></use>
+      </svg>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600 block mb-2">Formatos de Atuação</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-900 tracking-tight mb-4">
+            Escolha o modelo ideal para a sua operação.
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600">
+            Atendimento sob medida conforme a complexidade patrimonial, observando integralmente a Tabela de Honorários da OAB/RJ.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+          <!-- Plano 1 -->
+          <div class="bg-white rounded-3xl border border-ivory-300 p-8 flex flex-col justify-between editorial-shadow">
+            <div>
+              <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-neutral-500 mb-3">Diagnóstico &amp; Parecer</span>
+              <h3 class="font-display text-2xl font-bold text-forest-900 mb-2">Consultoria Pontual</h3>
+              <p class="text-sm text-neutral-600 mb-6 leading-relaxed">
+                Ideal para análise de risco antes da assinatura de contratos, compra de imóveis ou esclarecimento de exigências registrais e ambientais.
+              </p>
+
+              <div class="py-4 border-y border-ivory-200 mb-6">
+                <span class="text-xs text-neutral-500 block">Modalidade</span>
+                <span class="font-display text-xl font-bold text-forest-900">Escopo Fechado</span>
+              </div>
+
+              <button type="button" onclick="openModal('Consultoria Pontual')" class="w-full py-3.5 px-5 rounded-xl border border-forest-900 text-forest-900 hover:bg-forest-900 hover:text-white text-sm font-semibold transition-all mb-6 cursor-pointer">
+                Solicitar Proposta
+              </button>
+
+              <ul class="space-y-3.5 text-sm text-neutral-700">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Parecer jurídico fundamentado</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Análise de matrícula e certidões</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Reunião executiva presencial ou online</span>
+                </li>
+                <li class="extra-item hidden flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Checklist de mitigação de passivos</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="togglePlanDetails(this)" class="mt-6 pt-4 border-t border-ivory-200 text-xs font-semibold text-neutral-500 hover:text-forest-900 flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+              <span>Ver mais detalhes</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <!-- Plano 2 -->
+          <div class="bg-white rounded-3xl border-2 border-champagne-500 p-8 flex flex-col justify-between editorial-shadow relative lg:-my-3">
+            <div class="absolute -top-3.5 left-8 bg-champagne-500 text-white text-[11px] font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+              Mais Procurado
+            </div>
+
+            <div>
+              <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-champagne-600 mb-3">Acompanhamento Contínuo</span>
+              <h3 class="font-display text-2xl font-bold text-forest-900 mb-2">Assessoria Patrimonial 360°</h3>
+              <p class="text-sm text-neutral-600 mb-6 leading-relaxed">
+                Proteção jurídica permanente para construtoras, incorporadoras, fazendas e investidores com demandas recorrentes.
+              </p>
+
+              <div class="py-4 border-y border-ivory-200 mb-6">
+                <span class="text-xs text-neutral-500 block">Modalidade</span>
+                <span class="font-display text-xl font-bold text-forest-900">Retainer Mensal Dedicado</span>
+              </div>
+
+              <button type="button" onclick="openModal('Assessoria Patrimonial 360°')" class="w-full py-3.5 px-5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-sm font-semibold transition-all shadow-sm mb-6 cursor-pointer">
+                Agendar Reunião Executiva
+              </button>
+
+              <ul class="space-y-3.5 text-sm text-neutral-700">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span><strong>Prioridade total</strong> no atendimento direto</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Due Diligence ilimitada para novas áreas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Gestão de condicionantes ambientais e CAR</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Acesso integral ao Portal Digital do Cliente</span>
+                </li>
+                <li class="extra-item hidden flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Interface direta com engenheiros e topógrafos</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="togglePlanDetails(this)" class="mt-6 pt-4 border-t border-ivory-200 text-xs font-semibold text-champagne-600 hover:text-forest-900 flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+              <span>Ver mais detalhes</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <!-- Plano 3 -->
+          <div class="bg-white rounded-3xl border border-ivory-300 p-8 flex flex-col justify-between editorial-shadow">
+            <div>
+              <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-neutral-500 mb-3">Regularização &amp; Defesa</span>
+              <h3 class="font-display text-2xl font-bold text-forest-900 mb-2">Projetos &amp; Contencioso</h3>
+              <p class="text-sm text-neutral-600 mb-6 leading-relaxed">
+                Condução completa de processos de usucapião, loteamentos, licenciamento ambiental complexo e defesas administrativas ou judiciais.
+              </p>
+
+              <div class="py-4 border-y border-ivory-200 mb-6">
+                <span class="text-xs text-neutral-500 block">Modalidade</span>
+                <span class="font-display text-xl font-bold text-forest-900">Por Etapa / Processo</span>
+              </div>
+
+              <button type="button" onclick="openModal('Projetos & Contencioso')" class="w-full py-3.5 px-5 rounded-xl border border-forest-900 text-forest-900 hover:bg-forest-900 hover:text-white text-sm font-semibold transition-all mb-6 cursor-pointer">
+                Apresentar Caso
+              </button>
+
+              <ul class="space-y-3.5 text-sm text-neutral-700">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Atuação junto a Cartórios, Prefeituras e INEA</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Defesa em autos de infração e embargos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Relatórios periódicos de andamento</span>
+                </li>
+                <li class="extra-item hidden flex items-start gap-2.5">
+                  <i data-lucide="check" class="w-4 h-4 text-champagne-600 shrink-0 mt-0.5"></i>
+                  <span>Sustentação oral e acompanhamento em tribunais</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="togglePlanDetails(this)" class="mt-6 pt-4 border-t border-ivory-200 text-xs font-semibold text-neutral-500 hover:text-forest-900 flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+              <span>Ver mais detalhes</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: PORTAL DO CLIENTE INTERATIVO (MOCKUP IPHONE 17 PRO) -->
+    <section id="portal" class="py-20 lg:py-24 bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Mockup iPhone 17 Pro -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-[300px] sm:w-[316px] aspect-[9/19.5] max-h-[650px] bg-ivory-100 rounded-[3.1rem] p-2.5 border-[4px] border-forest-900 editorial-shadow flex flex-col">
+              <div class="bg-white rounded-[2.55rem] overflow-hidden border border-ivory-300 flex-1 flex flex-col justify-between relative">
+                <div>
+                  <!-- Dynamic Island -->
+                  <div class="pt-3 pb-2 flex justify-center bg-ivory-100/70">
+                    <div class="w-24 h-6 rounded-full bg-forest-950 flex items-center justify-end pr-2.5 shadow-inner">
+                      <span class="w-2 h-2 rounded-full bg-forest-800 ring-1 ring-champagne-400/40"></span>
+                    </div>
+                  </div>
+
+                  <div class="px-5 pt-2 pb-4 border-b border-ivory-200 flex items-center justify-between bg-ivory-100/70">
+                    <img src="assets/logo-vertical.jpg" alt="GP" class="h-10 w-auto object-contain mix-blend-multiply" />
+                    <span class="px-2.5 py-1 rounded-full bg-forest-900/5 text-forest-900 text-[10px] font-semibold">Portal Ativo</span>
+                  </div>
+
+                  <div class="grid grid-cols-3 gap-1 p-2 bg-ivory-100 text-[11px] font-semibold">
+                    <button type="button" onclick="switchAppTab('processos', this)" class="app-tab py-2 rounded-lg bg-forest-900 text-white transition-all cursor-pointer">Processos</button>
+                    <button type="button" onclick="switchAppTab('licencas', this)" class="app-tab py-2 rounded-lg text-neutral-600 hover:text-forest-900 transition-all cursor-pointer">Licenças</button>
+                    <button type="button" onclick="switchAppTab('acervo', this)" class="app-tab py-2 rounded-lg text-neutral-600 hover:text-forest-900 transition-all cursor-pointer">Acervo</button>
+                  </div>
+
+                  <div id="appScreenContent" class="p-5 space-y-4 flex-1 overflow-y-auto">
+                    <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+                      <div class="flex items-center justify-between mb-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">2º RGI Teresópolis</span>
+                        <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Concluído</span>
+                      </div>
+                      <p class="text-xs font-bold text-forest-900">Retificação de Área &amp; SIRGAS 2000</p>
+                      <p class="text-[11px] text-neutral-500 mt-1">Matrícula averbada sem exigências.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+                      <div class="flex items-center justify-between mb-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">INEA / Licenciamento</span>
+                        <span class="text-[10px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded">Em Análise</span>
+                      </div>
+                      <p class="text-xs font-bold text-forest-900">Licença de Instalação — Loteamento</p>
+                      <p class="text-[11px] text-neutral-500 mt-1">Vistoria técnica agendada para dia 18.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Barra Inferior de Gesto -->
+                <div class="pt-2 pb-2.5 flex justify-center bg-white">
+                  <span class="w-28 h-1 rounded-full bg-forest-900/20"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600 block mb-2">Transparência &amp; Governança</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-900 tracking-tight mb-5">
+              Acompanhe cada etapa do seu imóvel ou processo em tempo real.
+            </h2>
+            <p class="text-base text-neutral-600 leading-relaxed mb-8">
+              Eliminamos a opacidade jurídica. Clientes contam com relatórios objetivos, alertas de prazos de condicionantes ambientais e acesso organizado a matrículas, plantas georreferenciadas e pareceres.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
+              <div class="p-5 rounded-2xl bg-ivory-100 border border-ivory-300/80">
+                <i data-lucide="bell-ring" class="w-5 h-5 text-champagne-600 mb-3"></i>
+                <h4 class="font-display text-sm font-bold text-forest-900 mb-1">Monitoramento de Condicionantes</h4>
+                <p class="text-xs text-neutral-600 leading-relaxed">Controle preventivo de prazos junto ao INEA, IBAMA e secretarias municipais.</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-ivory-100 border border-ivory-300/80">
+                <i data-lucide="folder-check" class="w-5 h-5 text-champagne-600 mb-3"></i>
+                <h4 class="font-display text-sm font-bold text-forest-900 mb-1">Dossiê Digital Auditável</h4>
+                <p class="text-xs text-neutral-600 leading-relaxed">Plantas, certidões vintenárias, CAR e protocolos centralizados em um só lugar.</p>
+              </div>
+            </div>
+
+            <a href="https://wa.me/5521984799335?text=Ol%C3%A1%2C%20Dr.%20Guilherme.%20Gostaria%20de%20agendar%20uma%20conversa%20sobre%20assessoria%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-sm font-semibold transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4 text-champagne-400"></i>
+              Falar Diretamente pelo WhatsApp
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: BLOG & INSIGHTS JURÍDICOS -->
+    <section id="blog" class="py-20 lg:py-24 bg-ivory-100 border-t border-ivory-300/70 relative overflow-hidden">
+      <svg class="absolute -left-24 bottom-8 w-[400px] h-[400px] text-champagne-500/[0.06] pointer-events-none select-none">
+        <use href="#gp-watermark"></use>
+      </svg>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+          <div class="max-w-2xl">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600 block mb-2">Conteúdo Jurídico Informativo</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-900 tracking-tight mb-3">
+              Blog &amp; Insights Jurídicos.
+            </h2>
+            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+              Análises técnicas sobre segurança imobiliária, licenciamento ambiental e regularização fundiária na Região Serrana e no Estado do Rio de Janeiro.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filtrar artigos do blog">
+            <button type="button" onclick="filterBlogPosts('Todos', this)" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-forest-900 text-white border border-forest-900 transition-all cursor-pointer">
+              Todos
+            </button>
+            <button type="button" onclick="filterBlogPosts('Direito Imobiliário', this)" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-neutral-600 border border-ivory-300 hover:border-champagne-500 hover:text-forest-900 transition-all cursor-pointer">
+              Direito Imobiliário
+            </button>
+            <button type="button" onclick="filterBlogPosts('Direito Ambiental', this)" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-neutral-600 border border-ivory-300 hover:border-champagne-500 hover:text-forest-900 transition-all cursor-pointer">
+              Direito Ambiental
+            </button>
+            <button type="button" onclick="filterBlogPosts('Regularização Fundiária', this)" class="blog-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-neutral-600 border border-ivory-300 hover:border-champagne-500 hover:text-forest-900 transition-all cursor-pointer">
+              Regularização Fundiária
+            </button>
+          </div>
+        </div>
+
+        <div id="blogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <article data-category="Direito Imobiliário" class="blog-card bg-white rounded-3xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all editorial-shadow">
+            <div>
+              <div class="h-44 bg-ivory-200 relative overflow-hidden">
+                <img src="assets/loteamento-planta.jpg" alt="Due Diligence Imobiliária na Região Serrana" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/60 via-transparent to-transparent"></div>
+                <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-white/95 text-[11px] font-semibold text-forest-900">Direito Imobiliário</span>
+                <span class="absolute bottom-3 left-4 text-[11px] font-medium text-white">04 Dez 2026 &bull; 6 min</span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-bold text-forest-900 mb-2.5 leading-snug">
+                  Due Diligence Imobiliária na Região Serrana: 7 passivos ocultos antes de fechar negócio
+                </h3>
+                <p class="text-sm text-neutral-600 leading-relaxed">
+                  Como auditar cadeia dominial, faixas de APP, restrições urbanísticas e débitos vinculados antes de assinar contratos ou escrituras.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-ivory-200 flex items-center justify-between">
+              <button type="button" onclick="openArticleModal('artigo-due-diligence')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Ler artigo completo <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+              <span class="text-[11px] text-neutral-400">OAB Prov. 205/2021</span>
+            </div>
+          </article>
+
+          <article data-category="Direito Ambiental" class="blog-card bg-white rounded-3xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all editorial-shadow">
+            <div>
+              <div class="h-44 bg-ivory-200 relative overflow-hidden">
+                <img src="assets/estudo-plantas.jpg" alt="Licenciamento Ambiental no INEA e Supressão Vegetal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/60 via-transparent to-transparent"></div>
+                <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-white/95 text-[11px] font-semibold text-forest-900">Direito Ambiental</span>
+                <span class="absolute bottom-3 left-4 text-[11px] font-medium text-white">21 Nov 2026 &bull; 7 min</span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-bold text-forest-900 mb-2.5 leading-snug">
+                  Licenciamento Ambiental no INEA e Supressão Vegetal: como destravar empreendimentos sem embargos
+                </h3>
+                <p class="text-sm text-neutral-600 leading-relaxed">
+                  Boas práticas de enquadramento ambiental, supressão vegetal na Mata Atlântica e gestão preventiva de condicionantes em LP, LI e LO.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-ivory-200 flex items-center justify-between">
+              <button type="button" onclick="openArticleModal('artigo-licenciamento-inea')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Ler artigo completo <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+              <span class="text-[11px] text-neutral-400">OAB Prov. 205/2021</span>
+            </div>
+          </article>
+
+          <article data-category="Regularização Fundiária" class="blog-card bg-white rounded-3xl border border-ivory-300/80 overflow-hidden flex flex-col justify-between group hover:border-champagne-500/60 transition-all editorial-shadow">
+            <div>
+              <div class="h-44 bg-ivory-200 relative overflow-hidden">
+                <img src="assets/georreferenciamento.jpg" alt="Georreferenciamento SIRGAS 2000 e Retificação de Área" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/60 via-transparent to-transparent"></div>
+                <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-white/95 text-[11px] font-semibold text-forest-900">Regularização Fundiária</span>
+                <span class="absolute bottom-3 left-4 text-[11px] font-medium text-white">09 Nov 2026 &bull; 5 min</span>
+              </div>
+              <div class="p-6">
+                <h3 class="font-display text-lg font-bold text-forest-900 mb-2.5 leading-snug">
+                  Georreferenciamento SIRGAS 2000 e Retificação de Área: quando a certificação no INCRA é obrigatória
+                </h3>
+                <p class="text-sm text-neutral-600 leading-relaxed">
+                  Entenda quando o georreferenciamento certificado no SIGEF/INCRA é exigido em registro e como retificar matrículas com segurança.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-ivory-200 flex items-center justify-between">
+              <button type="button" onclick="openArticleModal('artigo-georreferenciamento')" class="text-xs font-semibold text-forest-900 group-hover:text-champagne-600 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+                Ler artigo completo <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+              <span class="text-[11px] text-neutral-400">OAB Prov. 205/2021</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6: O ESCRITÓRIO & ABRANGÊNCIA (MARQUEE CLEAN) -->
+    <section id="escritorio" class="py-20 bg-white border-t border-ivory-300/70 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+          <div class="lg:col-span-6">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600 block mb-2">Sobre o Escritório</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest-900 tracking-tight mb-5">
+              Rigor técnico entre o Direito, a Engenharia e o Meio Ambiente.
+            </h2>
+            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed mb-5">
+              Com sede no Centro de Teresópolis — coração da Região Serrana do Rio de Janeiro — o escritório <strong>Guilherme Paim</strong> atua na interseção estratégica entre o Direito Imobiliário e a legislação ambiental.
+            </p>
+            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed mb-7">
+              Trabalhamos lado a lado com engenheiros florestais, topógrafos e arquitetos para destravar empreendimentos, regularizar propriedades complexas e assegurar tranquilidade jurídica a famílias, investidores e incorporadoras.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-6 text-sm text-forest-900 font-medium">
+              <div class="flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-champagne-600"></i>
+                <span>Av. Delfim Moreira, 341, Centro, Teresópolis - RJ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden border border-ivory-300 editorial-shadow bg-white p-2.5">
+              <img
+                src="assets/estudo-plantas.jpg"
+                alt="Dr. Guilherme Paim analisando plantas arquitetônicas e fundiárias"
+                class="w-full h-[340px] sm:h-[380px] object-cover rounded-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faixa Contínua de Municípios -->
+      <div class="border-y border-ivory-300/80 bg-ivory-100 py-4 overflow-hidden">
+        <div class="animate-marquee flex items-center gap-10 text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">
+          <span>Teresópolis</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Petrópolis</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Nova Friburgo</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Rio de Janeiro</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Região dos Lagos</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Guapimirim</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Cachoeiras de Macacu</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Sumidouro</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>São José do Vale do Rio Preto</span>
+          <span class="text-champagne-500">&bull;</span>
+          <!-- Duplicação para loop contínuo -->
+          <span>Teresópolis</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Petrópolis</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Nova Friburgo</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Rio de Janeiro</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Região dos Lagos</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Guapimirim</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Cachoeiras de Macacu</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>Sumidouro</span>
+          <span class="text-champagne-500">&bull;</span>
+          <span>São José do Vale do Rio Preto</span>
+          <span class="text-champagne-500">&bull;</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER CLEAN & CONFORMIDADE OAB -->
+  <footer class="bg-ivory-100 pt-16 pb-10 border-t border-ivory-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-ivory-200">
+        <div class="md:col-span-5">
+          <img src="assets/logo-horizontal.jpg" alt="Guilherme Paim" class="h-14 w-auto object-contain mix-blend-multiply mb-4" />
+          <p class="text-xs text-neutral-500 leading-relaxed max-w-sm">
+            Advocacia especializada em Direito Ambiental, Regularização Fundiária e Estruturação Imobiliária. Atendimento técnico, discreto e orientado à segurança patrimonial.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-xs text-neutral-600">
+          <h4 class="font-display font-bold text-forest-900 uppercase tracking-wider mb-3">Contato &amp; Endereço</h4>
+          <p class="flex items-center gap-2">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-champagne-600"></i>
+            <a href="https://wa.me/5521984799335" target="_blank" rel="noopener noreferrer" class="hover:text-forest-900">(21) 9.8479.9335</a>
+          </p>
+          <p class="flex items-center gap-2">
+            <i data-lucide="mail" class="w-3.5 h-3.5 text-champagne-600"></i>
+            <a href="mailto:contato@guilhermepaim.com.br" class="hover:text-forest-900">contato@guilhermepaim.com.br</a>
+          </p>
+          <p class="flex items-start gap-2">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-champagne-600 shrink-0 mt-0.5"></i>
+            <span>Av. Delfim Moreira, 341, Centro, Teresópolis - RJ</span>
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-xs text-neutral-600">
+          <h4 class="font-display font-bold text-forest-900 uppercase tracking-wider mb-3">Navegação</h4>
+          <ul class="space-y-2">
+            <li><a href="#atuacao" class="hover:text-forest-900">Áreas de Atuação</a></li>
+            <li><a href="#modelos" class="hover:text-forest-900">Modelos de Assessoria</a></li>
+            <li><a href="#portal" class="hover:text-forest-900">Portal do Cliente</a></li>
+            <li><a href="#blog" class="hover:text-forest-900">Blog</a></li>
+            <li><a href="#escritorio" class="hover:text-forest-900">O Escritório</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-neutral-400">
+        <p class="text-center sm:text-left max-w-2xl">
+          Conteúdo de caráter estritamente informativo, elaborado em conformidade com o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021.
+        </p>
+        <p class="shrink-0">
+          Desenvolvido por <span class="font-semibold text-neutral-600">Inovar Mídias</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       WIDGET DE VÍDEO FLUTUANTE (MINIMIZADO & EXPANDIDO)
+       ========================================== -->
+  <div id="gp-video-widget-root" aria-live="polite">
+    <!-- 1. Estado Minimizado: Bolha Circular 75x75 + Status Online -->
+    <div id="gp-video-bubble" role="button" tabindex="0" aria-label="Abrir vídeo de boas-vindas" onclick="expandVideoWidget()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();expandVideoWidget();}">
+      <div id="gp-video-bubble-inner">
+        <video id="gp-bubble-video" autoplay muted loop playsinline poster="assets/hero-guilherme.jpg"></video>
+      </div>
+      <span id="gp-video-online-dot" title="Online"></span>
+    </div>
+
+    <!-- 2. Estado Expandido: Card Vertical Responsivo (9/14) -->
+    <div id="gp-video-card" class="gp-hidden" role="dialog" aria-label="Vídeo em destaque">
+      <div class="gp-video-stage" id="gp-video-stage">
+        <video id="gp-expanded-video" playsinline loop poster="assets/hero-guilherme.jpg"></video>
+
+        <!-- Controles Superiores -->
+        <div class="gp-video-top-controls">
+          <div class="flex items-center gap-2">
+            <button type="button" id="gp-btn-playpause" class="gp-ctrl-btn" onclick="toggleExpandedPlayPause()" aria-label="Pausar ou reproduzir vídeo" title="Play / Pause">
+              <i data-lucide="pause" class="w-4 h-4"></i>
+            </button>
+            <button type="button" id="gp-btn-mute" class="gp-ctrl-btn" onclick="toggleExpandedMute()" aria-label="Ativar ou silenciar áudio" title="Som / Mudo">
+              <i data-lucide="volume-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <button type="button" class="gp-ctrl-btn" onclick="collapseVideoWidget()" aria-label="Fechar vídeo" title="Fechar">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Legenda em Branco sobre Gradiente Escuro Suave -->
+        <div class="gp-video-caption-overlay">
+          <p id="gp-video-caption-text" class="text-[13.5px] leading-snug font-medium text-white drop-shadow-sm"></p>
+        </div>
+      </div>
+
+      <!-- Área Branca Inferior com Botão CTA Full-Width -->
+      <div class="gp-video-cta-area">
+        <a id="gp-video-cta-link" href="#modal" onclick="handleVideoWidgetCta(event)" class="gp-video-cta-btn">
+          <span id="gp-video-cta-label">Começar agora</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-champagne-400"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE LEITURA COMPLETA DE ARTIGO -->
+  <div id="articleReaderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-forest-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col border border-ivory-300 shadow-2xl overflow-hidden">
+      <div class="px-6 sm:px-8 py-4 bg-ivory-100 border-b border-ivory-300/80 flex items-center justify-between gap-3 shrink-0">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <span id="readerCategory" class="px-3 py-1 rounded-full bg-forest-900 text-white text-[11px] font-semibold">Categoria</span>
+          <span id="readerMeta" class="text-xs text-neutral-500">Data &bull; Leitura</span>
+        </div>
+        <button type="button" onclick="closeArticleModal()" aria-label="Fechar artigo" class="w-9 h-9 rounded-full bg-white border border-ivory-300 hover:bg-ivory-200 flex items-center justify-center text-neutral-600 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 overflow-y-auto space-y-5 text-sm text-neutral-700 leading-relaxed">
+        <h3 id="readerTitle" class="font-display text-2xl font-bold text-forest-900 leading-snug">Título do Artigo</h3>
+        <p id="readerLead" class="text-sm sm:text-base font-medium text-neutral-700 border-l-2 border-champagne-500 pl-4"></p>
+        <div id="readerBody" class="space-y-4"></div>
+        <div class="p-4 rounded-2xl bg-ivory-100 border border-ivory-300">
+          <span class="block text-[11px] font-bold uppercase tracking-wider text-champagne-600 mb-1">Ponto de Atenção</span>
+          <p id="readerHighlight" class="text-xs sm:text-sm font-medium text-forest-900"></p>
+        </div>
+      </div>
+
+      <div class="px-6 sm:px-8 py-4 bg-ivory-100 border-t border-ivory-300/80 flex items-center justify-between gap-3 shrink-0">
+        <span class="text-xs text-neutral-500">Conteúdo informativo (Prov. 205/2021 OAB)</span>
+        <button type="button" onclick="openTriagemFromArticle()" class="px-4 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold inline-flex items-center gap-1.5 transition-all cursor-pointer">
+          <span>Enviar ao formulário de triagem</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-champagne-400"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE TRIAGEM & ENVIO SUPABASE + WHATSAPP -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-forest-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-8 border border-ivory-300 shadow-2xl relative">
+      <button type="button" onclick="closeModal()" aria-label="Fechar" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-ivory-100 hover:bg-ivory-200 flex items-center justify-center text-neutral-600 cursor-pointer">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <span class="text-[11px] font-semibold uppercase tracking-widest text-champagne-600 block mb-1">Triagem Confidencial</span>
+      <h3 id="modalTitle" class="font-display text-2xl font-bold text-forest-900 mb-2">Solicitar Análise Jurídica</h3>
+      <p class="text-xs text-neutral-500 mb-6">Preencha os dados abaixo para registrar sua solicitação e iniciar o atendimento diretamente com a equipe.</p>
+
+      <form id="leadForm" onsubmit="handleLeadSubmit(event)" class="space-y-4">
+        <input type="hidden" id="modalAssunto" value="Atendimento Estratégico" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="leadNome" class="block text-xs font-semibold text-forest-900 mb-1">Nome Completo *</label>
+            <input type="text" id="leadNome" required placeholder="Seu nome" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-sm focus:outline-none focus:border-champagne-500" />
+          </div>
+          <div>
+            <label for="leadContato" class="block text-xs font-semibold text-forest-900 mb-1">WhatsApp / Telefone *</label>
+            <input type="tel" id="leadContato" required placeholder="(21) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-sm focus:outline-none focus:border-champagne-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="leadPerfil" class="block text-xs font-semibold text-forest-900 mb-1">Perfil</label>
+            <select id="leadPerfil" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-sm focus:outline-none focus:border-champagne-500">
+              <option value="Incorporadora / Construtora">Incorporadora / Construtora</option>
+              <option value="Proprietário Rural / Urbano">Proprietário Rural / Urbano</option>
+              <option value="Investidor Imobiliário">Investidor Imobiliário</option>
+              <option value="Defesa Ambiental / Auto">Defesa Ambiental / Auto</option>
+            </select>
+          </div>
+          <div>
+            <label for="leadMunicipio" class="block text-xs font-semibold text-forest-900 mb-1">Município do Imóvel / Caso</label>
+            <input type="text" id="leadMunicipio" placeholder="Ex: Teresópolis - RJ" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-sm focus:outline-none focus:border-champagne-500" />
+          </div>
+        </div>
+
+        <div>
+          <label for="leadMensagem" class="block text-xs font-semibold text-forest-900 mb-1">Resumo da Demanda</label>
+          <textarea id="leadMensagem" rows="3" placeholder="Descreva brevemente o imóvel, licença ou necessidade jurídica..." class="w-full px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-sm focus:outline-none focus:border-champagne-500"></textarea>
+        </div>
+
+        <div id="leadStatusBanner" class="hidden text-xs font-medium px-3.5 py-2.5 rounded-xl bg-ivory-100 border border-ivory-300 text-forest-900"></div>
+
+        <button id="submitBtn" type="submit" class="w-full py-3.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-sm font-semibold transition-all flex items-center justify-center gap-2 cursor-pointer">
+          <span>Registrar &amp; Continuar no WhatsApp</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-champagne-400"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUPABASE SDK & SCRIPTS DA PÁGINA -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    // =========================================================================
+    // 1. CONFIGURAÇÕES CENTRALIZADAS DO WIDGET DE VÍDEO FLUTUANTE
+    // =========================================================================
+    const VIDEO_WIDGET_CONFIG = {
+      mp4VideoUrl: 'assets/pitch-30s.mp4',
+      posterUrl: 'assets/hero-guilherme.jpg',
+      captionText: 'Olá! Bem-vindo ao escritório Guilherme Paim. Como podemos blindar o seu patrimônio hoje?',
+      ctaText: 'Começar agora',
+      ctaUrl: '#modal',
+      openInNewTab: false
+    };
+
+    // =========================================================================
+    // 2. CONFIGURAÇÃO DO SUPABASE
+    // =========================================================================
+    const SUPABASE_URL = 'SUA_SUPABASE_URL';
+    const SUPABASE_ANON_KEY = 'SUA_SUPABASE_ANON_KEY';
+
+    let supabaseClient = null;
+    if (
+      window.supabase &&
+      SUPABASE_URL.startsWith('http') &&
+      SUPABASE_ANON_KEY !== 'SUA_SUPABASE_ANON_KEY'
+    ) {
+      supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    }
+
+    async function salvarLeadSupabase(payload) {
+      if (!supabaseClient) {
+        return false;
+      }
+      try {
+        const { error } = await supabaseClient
+          .from('leads_guilherme_paim')
+          .insert([payload]);
+
+        if (error) {
+          console.error('Erro ao gravar no Supabase:', error.message);
+          return false;
+        }
+        return true;
+      } catch (err) {
+        console.error('Falha de conexão com Supabase:', err);
+        return false;
+      }
+    }
+
+    // =========================================================================
+    // 3. LÓGICA DO WIDGET DE VÍDEO FLUTUANTE (MP4 LOCAL)
+    // =========================================================================
+    (function initVideoWidget() {
+      const bubbleVideo = document.getElementById('gp-bubble-video');
+      const expandedVideo = document.getElementById('gp-expanded-video');
+      const captionEl = document.getElementById('gp-video-caption-text');
+      const ctaLabelEl = document.getElementById('gp-video-cta-label');
+      const ctaLinkEl = document.getElementById('gp-video-cta-link');
+
+      if (captionEl) captionEl.textContent = VIDEO_WIDGET_CONFIG.captionText;
+      if (ctaLabelEl) ctaLabelEl.textContent = VIDEO_WIDGET_CONFIG.ctaText;
+      if (ctaLinkEl) {
+        ctaLinkEl.href = VIDEO_WIDGET_CONFIG.ctaUrl;
+        if (VIDEO_WIDGET_CONFIG.openInNewTab) {
+          ctaLinkEl.target = '_blank';
+          ctaLinkEl.rel = 'noopener noreferrer';
+        }
+      }
+
+      if (bubbleVideo) {
+        if (VIDEO_WIDGET_CONFIG.posterUrl) bubbleVideo.poster = VIDEO_WIDGET_CONFIG.posterUrl;
+        bubbleVideo.src = VIDEO_WIDGET_CONFIG.mp4VideoUrl;
+        bubbleVideo.muted = true;
+        bubbleVideo.loop = true;
+        bubbleVideo.playsInline = true;
+        bubbleVideo.play().catch(() => {});
+      }
+
+      if (expandedVideo) {
+        if (VIDEO_WIDGET_CONFIG.posterUrl) expandedVideo.poster = VIDEO_WIDGET_CONFIG.posterUrl;
+        expandedVideo.src = VIDEO_WIDGET_CONFIG.mp4VideoUrl;
+        expandedVideo.loop = true;
+        expandedVideo.playsInline = true;
+      }
+    })();
+
+    function expandVideoWidget() {
+      const bubble = document.getElementById('gp-video-bubble');
+      const card = document.getElementById('gp-video-card');
+      const bubbleVideo = document.getElementById('gp-bubble-video');
+      const expandedVideo = document.getElementById('gp-expanded-video');
+
+      if (bubble) bubble.style.display = 'none';
+      if (card) {
+        card.classList.remove('gp-hidden');
+        card.classList.add('gp-visible');
+      }
+
+      if (bubbleVideo) bubbleVideo.pause();
+
+      if (expandedVideo) {
+        expandedVideo.currentTime = 0;
+        expandedVideo.muted = false;
+        expandedVideo.play().catch(() => {
+          expandedVideo.muted = true;
+          expandedVideo.play().catch(() => {});
+          updateMuteIcon(true);
+        });
+        updatePlayPauseIcon(false);
+        updateMuteIcon(expandedVideo.muted);
+      }
+    }
+
+    function collapseVideoWidget() {
+      const bubble = document.getElementById('gp-video-bubble');
+      const card = document.getElementById('gp-video-card');
+      const bubbleVideo = document.getElementById('gp-bubble-video');
+      const expandedVideo = document.getElementById('gp-expanded-video');
+
+      if (expandedVideo) {
+        expandedVideo.pause();
+        expandedVideo.muted = true;
+      }
+
+      if (card) {
+        card.classList.remove('gp-visible');
+        card.classList.add('gp-hidden');
+      }
+      if (bubble) bubble.style.display = 'block';
+
+      if (bubbleVideo) {
+        bubbleVideo.muted = true;
+        bubbleVideo.play().catch(() => {});
+      }
+    }
+
+    function toggleExpandedPlayPause() {
+      const expandedVideo = document.getElementById('gp-expanded-video');
+      if (!expandedVideo) return;
+
+      if (expandedVideo.paused) {
+        expandedVideo.play().catch(() => {});
+        updatePlayPauseIcon(false);
+      } else {
+        expandedVideo.pause();
+        updatePlayPauseIcon(true);
+      }
+    }
+
+    function toggleExpandedMute() {
+      const expandedVideo = document.getElementById('gp-expanded-video');
+      if (!expandedVideo) return;
+
+      expandedVideo.muted = !expandedVideo.muted;
+      updateMuteIcon(expandedVideo.muted);
+    }
+
+    function updatePlayPauseIcon(isPaused) {
+      const btn = document.getElementById('gp-btn-playpause');
+      if (!btn) return;
+      btn.innerHTML = isPaused
+        ? '<i data-lucide="play" class="w-4 h-4"></i>'
+        : '<i data-lucide="pause" class="w-4 h-4"></i>';
+      lucide.createIcons();
+    }
+
+    function updateMuteIcon(isMuted) {
+      const btn = document.getElementById('gp-btn-mute');
+      if (!btn) return;
+      btn.innerHTML = isMuted
+        ? '<i data-lucide="volume-x" class="w-4 h-4"></i>'
+        : '<i data-lucide="volume-2" class="w-4 h-4"></i>';
+      lucide.createIcons();
+    }
+
+    function handleVideoWidgetCta(event) {
+      if (VIDEO_WIDGET_CONFIG.ctaUrl === '#modal') {
+        event.preventDefault();
+        collapseVideoWidget();
+        openModal('Atendimento Estratégico');
+      }
+    }
+
+    // =========================================================================
+    // 4. BLOG: FILTROS E MODAL DE LEITURA COMPLETA
+    // =========================================================================
+    const BLOG_ARTICLES = {
+      'artigo-due-diligence': {
+        category: 'Direito Imobiliário',
+        date: '04 Dez 2026',
+        readTime: '6 min de leitura',
+        title: 'Due Diligence Imobiliária na Região Serrana: 7 passivos ocultos antes de fechar negócio',
+        lead: 'Na aquisição de imóveis urbanos, áreas rurais ou glebas para empreendimentos na Região Serrana, a verificação restrita à matrícula não esgota os riscos patrimoniais.',
+        sections: [
+          {
+            heading: 'Cadeia dominial e divergência entre área e matrícula',
+            text: 'Matrículas antigas ou descrições imprecisas exigem conferência com levantamentos topográficos e atos anteriores para evitar entraves no registro ou retificações inesperadas.'
+          },
+          {
+            heading: 'Restrições ambientais e passivos propter rem',
+            text: 'Faixas de APP, áreas de preservação e eventuais autuações ambientais podem acompanhar o imóvel ou limitar o aproveitamento construtivo planejado.'
+          }
+        ],
+        highlight: 'Condicionar o fechamento definitivo à auditoria registral, fiscal e ambiental prévia reduz o risco de litígios e imobilização de capital.'
+      },
+      'artigo-licenciamento-inea': {
+        category: 'Direito Ambiental',
+        date: '21 Nov 2026',
+        readTime: '7 min de leitura',
+        title: 'Licenciamento Ambiental no INEA e Supressão Vegetal: como destravar empreendimentos sem embargos',
+        lead: 'O alinhamento entre engenharia, estudos ambientais e estratégia jurídica desde o início do projeto previne paralisações e exigências evitáveis.',
+        sections: [
+          {
+            heading: 'Enquadramento adequado e instrução técnica',
+            text: 'A correta definição do procedimento e a coerência documental entre projetos e requerimentos evitam indeferimentos ou interrupções no cronograma.'
+          },
+          {
+            heading: 'Cumprimento de condicionantes e prevenção de autos',
+            text: 'O monitoramento contínuo de prazos, autorizações e obrigações ambientais resguarda o empreendedor contra sanções administrativas e embargos.'
+          }
+        ],
+        highlight: 'A governança preventiva de condicionantes ambientais protege o cronograma da obra e a reputação do empreendimento.'
+      },
+      'artigo-georreferenciamento': {
+        category: 'Regularização Fundiária',
+        date: '09 Nov 2026',
+        readTime: '5 min de leitura',
+        title: 'Georreferenciamento SIRGAS 2000 e Retificação de Área: quando a certificação no INCRA é obrigatória',
+        lead: 'A precisão geodésica no sistema SIRGAS 2000 e a certificação no SIGEF/INCRA são determinantes para a segurança registral e a liquidez do imóvel rural.',
+        sections: [
+          {
+            heading: 'Exigências em atos de registro e desmembramento',
+            text: 'Operações de transferência, desmembramento ou remembramento de imóveis rurais demandam conformidade técnica e documental alinhada às normas vigentes.'
+          },
+          {
+            heading: 'Coerência entre cadastros e matrícula',
+            text: 'Alinhar planta, memorial descritivo, cadastros rurais e matrícula cartorária evita divergências que travam negócios e financiamentos.'
+          }
+        ],
+        highlight: 'A regularidade geodésica e registral consolida a segurança jurídica da propriedade e facilita futuras operações patrimoniais.'
+      }
+    };
+
+    let activeBlogArticle = null;
+
+    function filterBlogPosts(category, btn) {
+      document.querySelectorAll('.blog-filter-btn').forEach(b => {
+        b.classList.remove('bg-forest-900', 'text-white', 'border-forest-900');
+        b.classList.add('bg-white', 'text-neutral-600', 'border-ivory-300');
+      });
+      if (btn) {
+        btn.classList.add('bg-forest-900', 'text-white', 'border-forest-900');
+        btn.classList.remove('bg-white', 'text-neutral-600', 'border-ivory-300');
+      }
+
+      document.querySelectorAll('.blog-card').forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'Todos' || cardCat === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openArticleModal(id) {
+      const article = BLOG_ARTICLES[id];
+      if (!article) return;
+
+      activeBlogArticle = article;
+      document.getElementById('readerCategory').textContent = article.category;
+      document.getElementById('readerMeta').textContent = `${article.date} • ${article.readTime}`;
+      document.getElementById('readerTitle').textContent = article.title;
+      document.getElementById('readerLead').textContent = article.lead;
+      document.getElementById('readerHighlight').textContent = article.highlight;
+
+      document.getElementById('readerBody').innerHTML = article.sections.map(sec => `
+        <div>
+          <h4 class="font-display text-base font-bold text-forest-900 mb-1">${sec.heading}</h4>
+          <p class="text-neutral-600 leading-relaxed">${sec.text}</p>
+        </div>
+      `).join('');
+
+      const modal = document.getElementById('articleReaderModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeArticleModal() {
+      const modal = document.getElementById('articleReaderModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openTriagemFromArticle() {
+      const article = activeBlogArticle;
+      const assunto = article
+        ? `Blog: ${article.title.slice(0, 62)}...`
+        : 'Consulta sobre Artigo do Blog';
+
+      closeArticleModal();
+      openModal(assunto);
+
+      if (article) {
+        const mensagemField = document.getElementById('leadMensagem');
+        if (mensagemField && !mensagemField.value.trim()) {
+          mensagemField.value = `Tenho dúvida sobre o artigo "${article.title}" (${article.category}).`;
+        }
+      }
+    }
+
+    // =========================================================================
+    // 5. INTERAÇÕES GERAIS DA PÁGINA & MODAL
+    // =========================================================================
+    lucide.createIcons();
+
+    function scrollCarousel(direction) {
+      const container = document.getElementById('servicesCarousel');
+      if (container) {
+        container.scrollBy({ left: direction * 350, behavior: 'smooth' });
+      }
+    }
+
+    function togglePlanDetails(btn) {
+      const card = btn.closest('div');
+      if (!card) return;
+      const extras = card.querySelectorAll('.extra-item');
+      const label = btn.querySelector('span');
+      const isHidden = extras[0]?.classList.contains('hidden');
+
+      extras.forEach(el => el.classList.toggle('hidden'));
+      if (label) label.textContent = isHidden ? 'Ver menos detalhes' : 'Ver mais detalhes';
+    }
+
+    function switchAppTab(tab, btn) {
+      document.querySelectorAll('.app-tab').forEach(b => {
+        b.classList.remove('bg-forest-900', 'text-white');
+        b.classList.add('text-neutral-600');
+      });
+      if (btn) {
+        btn.classList.add('bg-forest-900', 'text-white');
+        btn.classList.remove('text-neutral-600');
+      }
+
+      const screen = document.getElementById('appScreenContent');
+      if (!screen) return;
+
+      const views = {
+        processos: `
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">2º RGI Teresópolis</span>
+              <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Concluído</span>
+            </div>
+            <p class="text-xs font-bold text-forest-900">Retificação de Área &amp; SIRGAS 2000</p>
+            <p class="text-[11px] text-neutral-500 mt-1">Matrícula averbada sem exigências.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">INEA / Licenciamento</span>
+              <span class="text-[10px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded">Em Análise</span>
+            </div>
+            <p class="text-xs font-bold text-forest-900">Licença de Instalação — Loteamento</p>
+            <p class="text-[11px] text-neutral-500 mt-1">Vistoria técnica agendada para dia 18.</p>
+          </div>
+        `,
+        licencas: `
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">CAR / Reserva Legal</span>
+              <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Ativo</span>
+            </div>
+            <p class="text-xs font-bold text-forest-900">Fazenda Vale Verde — 142 ha</p>
+            <p class="text-[11px] text-neutral-500 mt-1">Próxima renovação de condicionante em 11 meses.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600">Outorga Hídrica</span>
+              <span class="text-[10px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Regular</span>
+            </div>
+            <p class="text-xs font-bold text-forest-900">Captação Subterrânea Autorizada</p>
+            <p class="text-[11px] text-neutral-500 mt-1">Portaria publicada no D.O.E.</p>
+          </div>
+        `,
+        acervo: `
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600 block mb-1">PDF Auditado</span>
+            <p class="text-xs font-bold text-forest-900">Parecer_Due_Diligence_Gleba_A.pdf</p>
+            <p class="text-[11px] text-neutral-500 mt-1">Certidões vintenárias e mapa de sobreposição.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-ivory-100 border border-ivory-300/80">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-champagne-600 block mb-1">Planta Georreferenciada</span>
+            <p class="text-xs font-bold text-forest-900">Memorial_Descritivo_SIRGAS2000.pdf</p>
+            <p class="text-[11px] text-neutral-500 mt-1">ART assinada e certificada no SIGEF.</p>
+          </div>
+        `
+      };
+      screen.innerHTML = views[tab] || views.processos;
+    }
+
+    function openModal(assunto = 'Atendimento Estratégico') {
+      document.getElementById('modalAssunto').value = assunto;
+      document.getElementById('modalTitle').textContent = assunto;
+      const banner = document.getElementById('leadStatusBanner');
+      if (banner) {
+        banner.classList.add('hidden');
+        banner.textContent = '';
+      }
+      const modal = document.getElementById('contactModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('contactModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function iniciarTriagemHero() {
+      const perfil = document.getElementById('heroPerfil').value;
+      const cidade = document.getElementById('heroCidade').value;
+      document.getElementById('leadPerfil').value = perfil;
+      if (cidade) document.getElementById('leadMunicipio').value = cidade;
+      openModal(`Análise — ${perfil}`);
+    }
+
+    async function handleLeadSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const banner = document.getElementById('leadStatusBanner');
+      const originalHTML = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span>Registrando solicitação...</span>';
+
+      const payload = {
+        plano_interesse: document.getElementById('modalAssunto').value,
+        nome: document.getElementById('leadNome').value.trim(),
+        contato: document.getElementById('leadContato').value.trim(),
+        perfil: document.getElementById('leadPerfil').value,
+        municipio: document.getElementById('leadMunicipio').value.trim(),
+        mensagem: document.getElementById('leadMensagem').value.trim()
+      };
+
+      const saved = await salvarLeadSupabase(payload);
+      if (banner) {
+        banner.textContent = saved
+          ? 'Solicitação registrada no sistema. Abrindo WhatsApp...'
+          : 'Abrindo WhatsApp com os dados da sua solicitação...';
+        banner.classList.remove('hidden');
+      }
+
+      const textoWhatsApp = encodeURIComponent(
+        `Olá, Dr. Guilherme Paim. Solicitei uma análise pelo site:\n\n` +
+        `• *Assunto:* ${payload.plano_interesse}\n` +
+        `• *Nome:* ${payload.nome}\n` +
+        `• *Perfil:* ${payload.perfil}\n` +
+        `• *Município:* ${payload.municipio || 'Não informado'}\n` +
+        `• *Resumo:* ${payload.mensagem || 'Gostaria de agendar uma consulta.'}`
+      );
+
+      btn.disabled = false;
+      btn.innerHTML = originalHTML;
+      closeModal();
+      window.open(`https://wa.me/5521984799335?text=${textoWhatsApp}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Fechamento por backdrop e tecla Escape
+    document.getElementById('contactModal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'contactModal') closeModal();
+    });
+    document.getElementById('articleReaderModal')?.addEventListener('click', (e) => {
+      if (e.target.id === 'articleReaderModal') closeArticleModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!document.getElementById('articleReaderModal')?.classList.contains('hidden')) {
+          closeArticleModal();
+        } else if (!document.getElementById('contactModal')?.classList.contains('hidden')) {
+          closeModal();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
